@@ -50,7 +50,7 @@
 
 <div align="center">
 <br>
-<a href="https://github.com/HueCord/huecord-manager/releases/latest/download/HueCord-Manager.apk"><img src="https://img.shields.io/badge/Baixar%20o%20HueCord%20Manager-8B5CF6?style=for-the-badge" alt="Baixar o HueCord Manager" height="44"></a>
+<a href="https://github.com/HueCord/huecord-manager/releases/latest/download/HueCord-Manager.apk"><img src="https://raw.githubusercontent.com/HueCord/.github/main/profile/assets/baixar-manager.svg" alt="Baixar o HueCord Manager" width="500"></a>
 <br><br>
 </div>
 
